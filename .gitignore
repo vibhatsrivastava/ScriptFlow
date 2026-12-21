@@ -1,0 +1,76 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+*.local.*
+
+# Logs and runtime output
+*.log
+logs/
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+.tox/
+.nox/
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+
+# Node.js and frontend builds
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+
+# .NET and Visual Studio builds
+bin/
+obj/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# PowerShell and generated artifacts
+*.pssc
+*.clixml
+*.nupkg
+packages/
+
+# Docker local state
+.docker/
+
+# Test evidence and local secrets
+test-results/
+artifacts/
+secrets/
